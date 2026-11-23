@@ -22,7 +22,7 @@ d
 c
 b
 a
-c
+c b
 c
 c
 a
@@ -30,7 +30,7 @@ a
 c
 b
 d
-a
+a c
 b
 c
 d
@@ -46,7 +46,7 @@ c
 d
 d
 a
-b
+a
 b
 c
 b
@@ -54,7 +54,7 @@ a
 d
 c
 c
-c
+c A
 c
 b
 a
@@ -62,11 +62,11 @@ b
 a
 c
 a
-?
+?  B
 b
 c
 b
-c
+a
 c
 a
 c
@@ -92,7 +92,7 @@ c
 a
 d
 c
-d
+d c
 b
 a
 b
